@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+ENV/
+
+# Testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+secrets/
+*.secret
+*.token
+*.pem
+*.key
+
+# AWS/local configuration
+.aws/
+.aws-sam/
+samconfig.toml
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local data and generated files
+# uploads/
+# outputs/
+# generated/
+# data/local/
+# *.db
+# *.sqlite3
+# *.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
